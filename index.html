@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informe de Gestión Semestral - Resultados, Análisis y Proyecciones">
+  <title>Informe de Gestión Semestral | Resultados y Proyecciones</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="report-container">
+
+  <!-- ════════════════════════════════════════
+       COVER / PORTADA
+       ════════════════════════════════════════ -->
+  <header class="cover">
+    <div class="cover-top">
+      <img src="logo.jpg" alt="Logo de la empresa" class="cover-logo">
+      <span class="cover-badge"><i class="fas fa-chart-line"></i> Informe Semestral</span>
+    </div>
+    <div class="cover-content">
+      <h1>Informe de Gestión <span>Semestral</span></h1>
+      <div class="cover-divider"></div>
+      <p class="subtitle">Resultados de matrículas, análisis de captación, estrategias ejecutadas y proyecciones para el próximo periodo.</p>
+    </div>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Periodo: Semestre I — 2026</span>
+      </div>
+      <div class="cover-meta-item">
+        <i class="fas fa-user-tie"></i>
+        <span>Ingreso: 27 de abril</span>
+      </div>
+      <div class="cover-meta-item">
+        <i class="fas fa-users"></i>
+        <span>Cohorte F — Posgrado: 11 de 27 MTR</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════
+       1. ¿CÓMO VAMOS?
+       ════════════════════════════════════════ -->
+  <section class="section-card" id="como-vamos">
+    <div class="section-header">
+      <div class="section-icon"><i class="fas fa-route"></i></div>
+      <div>
+        <h2>1. ¿Cómo Vamos?</h2>
+        <p class="section-subtitle">Estado actual del proceso de matrículas</p>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-value">27 Abr</div>
+        <div class="kpi-label">Fecha de Ingreso</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value gold">11</div>
+        <div class="kpi-label">MTR en Posgrado</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">27</div>
+        <div class="kpi-label">Meta Posgrado Cohorte F</div>
+      </div>
+      <div class="kpi-card alert-card">
+        <div class="kpi-value">40.7%</div>
+        <div class="kpi-label">Avance Cohorte F</div>
+      </div>
+    </div>
+
+    <div class="progress-row">
+      <span class="progress-label">Cohorte F</span>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" style="width: 40.7%"></div>
+      </div>
+      <span class="progress-percent">11 / 27</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       2. NÚMEROS
+       ════════════════════════════════════════ -->
+  <section class="section-card" id="numeros">
+    <div class="section-header">
+      <div class="section-icon"><i class="fas fa-chart-bar"></i></div>
+      <div>
+        <h2>2. Números del Semestre</h2>
+        <p class="section-subtitle">Meta vs. matrículas reales, conversión y canales</p>
+      </div>
+    </div>
+
+    <!-- Meta vs Matrículas -->
+    <h3 class="sub-title">Meta vs. Matrículas</h3>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Línea</th>
+            <th>Meta</th>
+            <th>Matrículas</th>
+            <th>Cumplimiento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Posgrado</td>
+            <td class="table-value">77</td>
+            <td class="table-value">38</td>
+            <td class="table-value negative">49.4%</td>
+          </tr>
+          <tr>
+            <td>Pregrado</td>
+            <td class="table-value">100</td>
+            <td class="table-value">70</td>
+            <td class="table-value neutral">70.0%</td>
+          </tr>
+          <tr>
+            <td>SENA</td>
+            <td class="table-value">200</td>
+            <td class="table-value">142</td>
+            <td class="table-value neutral">71.0%</td>
+          </tr>
+          <tr class="total-row">
+            <td><strong>Total</strong></td>
+            <td class="table-value">377</td>
+            <td class="table-value">250</td>
+            <td class="table-value negative">66.3%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card danger-card">
+        <div class="kpi-value">127</div>
+        <div class="kpi-label">Faltantes para Meta</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">250</div>
+        <div class="kpi-label">Matrículas Logradas</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value gold">377</div>
+        <div class="kpi-label">Meta Total</div>
+      </div>
+    </div>
+
+    <!-- Progreso por línea -->
+    <h3 class="sub-title">Progreso por Línea</h3>
+    <div class="progress-row">
+      <span class="progress-label">Posgrado</span>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" style="width: 49.4%"></div>
+      </div>
+      <span class="progress-percent">49.4%</span>
+    </div>
+    <div class="progress-row">
+      <span class="progress-label">Pregrado</span>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" style="width: 70%"></div>
+      </div>
+      <span class="progress-percent">70.0%</span>
+    </div>
+    <div class="progress-row">
+      <span class="progress-label">SENA</span>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" style="width: 71%"></div>
+      </div>
+      <span class="progress-percent">71.0%</span>
+    </div>
+
+    <!-- Leads Generados vs Matriculados -->
+    <h3 class="sub-title">Leads Generados vs. Matriculados</h3>
+
+    <div class="funnel">
+      <div class="funnel-step">
+        <div class="funnel-value">410</div>
+        <div class="funnel-label">Leads Generados</div>
+      </div>
+      <div class="funnel-arrow"><i class="fas fa-arrow-right"></i></div>
+      <div class="funnel-step">
+        <div class="funnel-value" style="color: var(--gold-dark);">252</div>
+        <div class="funnel-label">Matriculados</div>
+      </div>
+      <div class="funnel-arrow"><i class="fas fa-arrow-right"></i></div>
+      <div class="funnel-step">
+        <div class="funnel-value" style="color: #16A34A;">61.46%</div>
+        <div class="funnel-label">Conversión Total</div>
+      </div>
+    </div>
+
+    <!-- Conversión Real por Línea -->
+    <h3 class="sub-title">Conversión Real por Línea</h3>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Línea</th>
+            <th>Leads</th>
+            <th>Matriculados</th>
+            <th>Conversión</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Posgrado</td>
+            <td class="table-value">68</td>
+            <td class="table-value">38</td>
+            <td class="table-value neutral">57.35%</td>
+          </tr>
+          <tr>
+            <td>Pregrado</td>
+            <td class="table-value">134</td>
+            <td class="table-value">70</td>
+            <td class="table-value neutral">52.24%</td>
+          </tr>
+          <tr>
+            <td>SENA</td>
+            <td class="table-value">207</td>
+            <td class="table-value">144</td>
+            <td class="table-value positive">69.57%</td>
+          </tr>
+          <tr class="total-row">
+            <td><strong>Total</strong></td>
+            <td class="table-value">410</td>
+            <td class="table-value">252</td>
+            <td class="table-value neutral">61.46%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Canales de Matrículas -->
+    <h3 class="sub-title">Canales que Trajeron Más Matrículas</h3>
+
+    <div class="bar-chart">
+      <div class="bar-row">
+        <span class="bar-label">Bases</span>
+        <div class="bar-track">
+          <div class="bar-fill blue" style="width: 100%;">100</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">CRM</span>
+        <div class="bar-track">
+          <div class="bar-fill gold" style="width: 61%;">61</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Referidos</span>
+        <div class="bar-track">
+          <div class="bar-fill blue" style="width: 40%;">40</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Redes</span>
+        <div class="bar-track">
+          <div class="bar-fill gold" style="width: 24%;">24</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Vacío</span>
+        <div class="bar-track">
+          <div class="bar-fill dark" style="width: 8%;">8</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Visita CSU</span>
+        <div class="bar-track">
+          <div class="bar-fill blue" style="width: 4%;">4</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Bases U</span>
+        <div class="bar-track">
+          <div class="bar-fill gold" style="width: 2%;">1</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Ferias</span>
+        <div class="bar-track">
+          <div class="bar-fill dark" style="width: 2%;">1</div>
+        </div>
+        <span class="bar-count"></span>
+      </div>
+    </div>
+
+    <!-- ¿Qué pasó con las líneas que no llegaron? -->
+    <h3 class="sub-title">¿Qué Pasó con las Líneas que No Llegaron?</h3>
+
+    <div class="insight-box warning">
+      <h4><i class="fas fa-exclamation-triangle"></i> Análisis de Resultado</h4>
+      <p>Considero que faltó una <strong>previsualización más anticipada del proceso</strong>, es decir, comenzar la gestión con mayor antelación. Desde mi perspectiva, cuando ya estamos en la última semana de ingresos, deberíamos estar enfocados en nuevas oportunidades, ya que en ese punto los cierres son más difíciles: o no se concretan, o si se concretan, el tiempo para que ingresen es muy limitado.</p>
+    </div>
+
+    <div class="insight-box">
+      <h4><i class="fas fa-info-circle"></i> Organización y Equipo</h4>
+      <p>También hizo falta mayor <strong>organización en todos los aspectos</strong>. No contábamos con un equipo estable enfocado en matrículas, debido a varios cambios que se presentaron. Aunque estuvimos cerca en las tres líneas, considero que es más efectivo <strong>enfocarnos en asegurar al menos una meta primero</strong>, y luego avanzar con las demás, en lugar de intentar alcanzar las tres simultáneamente.</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       3. CAPTACIÓN
+       ════════════════════════════════════════ -->
+  <section class="section-card" id="captacion">
+    <div class="section-header">
+      <div class="section-icon"><i class="fas fa-magnet"></i></div>
+      <div>
+        <h2>3. Captación</h2>
+        <p class="section-subtitle">Cómo captamos, qué convierte y dónde se caen</p>
+      </div>
+    </div>
+
+    <!-- ¿Cómo captamos hoy? -->
+    <h3 class="sub-title">¿Cómo Estamos Captando Hoy?</h3>
+    <p class="text-content">
+      Actualmente captamos leads principalmente a través de <strong>tablero</strong> (nuestra mayor fuente de MTR), por lo cual le damos un enfoque prioritario. También trabajamos con <strong>referidos</strong>, buscando brindar una buena experiencia a los estudiantes para incentivar recomendaciones, y con <strong>bases de datos</strong>, las cuales gestionamos de forma constante hasta encontrar oportunidades de conversión.
+    </p>
+
+    <!-- ¿Qué canal convierte? -->
+    <h3 class="sub-title">¿Qué Canal Convierte vs. Posicionamiento?</h3>
+
+    <div class="strategy-grid">
+      <div class="strategy-card">
+        <h4><i class="fas fa-check-circle" style="color: #16A34A;"></i> &nbsp;Bases de Datos — Alta Conversión</h4>
+        <p>Mayor fuente de matriculados. Gestión más compleja (~1 de cada 100 contactos), pero aporta el mayor volumen de conversiones en números absolutos.</p>
+      </div>
+      <div class="strategy-card">
+        <h4><i class="fas fa-check-circle" style="color: var(--blue);"></i> &nbsp;Redes Sociales — Conversión Eficiente</h4>
+        <p>Mayor tasa de conversión (~1 de cada 50), aunque en volumen sigue siendo más relevante bases de datos. Buen rendimiento por lead generado.</p>
+      </div>
+      <div class="strategy-card">
+        <h4><i class="fas fa-bullhorn" style="color: var(--gold);"></i> &nbsp;Ferias y Visitas — Posicionamiento</h4>
+        <p>Generan menos leads considerando el tiempo y recursos invertidos. Sin embargo, aportan significativamente al <strong>posicionamiento de marca</strong> y reconocimiento institucional.</p>
+      </div>
+    </div>
+
+    <!-- ¿Dónde se caen los prospectos? -->
+    <h3 class="sub-title">¿Dónde Se Caen los Prospectos?</h3>
+
+    <div class="insight-box">
+      <h4><i class="fas fa-exclamation-circle"></i> Punto Principal de Caída: El Pago</h4>
+      <p>Según validación con el equipo (Andrés, Juan, Tania y Jorge), el principal punto de caída es en el <strong>momento del pago</strong>:</p>
+    </div>
+
+    <div class="quote-grid">
+      <div class="quote-card">
+        <div class="name"><i class="fas fa-user"></i> &nbsp;Juan</div>
+        <p>"No logran conseguir el dinero o no pueden financiar."</p>
+      </div>
+      <div class="quote-card">
+        <div class="name"><i class="fas fa-user"></i> &nbsp;Andrés</div>
+        <p>"No finalizan el proceso a tiempo, presentan temas personales o deciden postergar para otra cohorte."</p>
+      </div>
+      <div class="quote-card">
+        <div class="name"><i class="fas fa-user"></i> &nbsp;Tania</div>
+        <p>"Después de enviar la orden de matrícula, dejan de responder (llamadas, WhatsApp y seguimientos)."</p>
+      </div>
+      <div class="quote-card">
+        <div class="name"><i class="fas fa-user"></i> &nbsp;Jorge</div>
+        <p>"Se genera la orden, pero el prospecto deja de responder o indica falta de dinero."</p>
+      </div>
+    </div>
+
+    <!-- Tipo de prospecto -->
+    <h3 class="sub-title">Tipo de Prospecto: Preparado vs. Frío</h3>
+
+    <div class="strategy-grid">
+      <div class="strategy-card">
+        <h4><i class="fas fa-fire" style="color: #DC2626;"></i> &nbsp;Más Preparados: CRM</h4>
+        <p>Muestran mayor interés desde el inicio y tienen mejor conversión. Son leads que ya conocen la oferta y están más avanzados en su decisión de compra.</p>
+      </div>
+      <div class="strategy-card">
+        <h4><i class="fas fa-snowflake" style="color: var(--blue);"></i> &nbsp;Más Fríos: Bases de Datos</h4>
+        <p>El contacto es en frío y requiere mayor esfuerzo de conversión. Sin embargo, por volumen, siguen siendo la principal fuente de matriculados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       4. ESTRATEGIAS
+       ════════════════════════════════════════ -->
+  <section class="section-card" id="estrategias">
+    <div class="section-header">
+      <div class="section-icon"><i class="fas fa-chess"></i></div>
+      <div>
+        <h2>4. Estrategias</h2>
+        <p class="section-subtitle">Lo que ejecutamos, lo que funcionó y lo que no</p>
+      </div>
+    </div>
+
+    <!-- Estrategias ejecutadas -->
+    <h3 class="sub-title">Estrategias Ejecutadas este Semestre</h3>
+
+    <ul class="content-list">
+      <li><strong>Priorización de leads de CRM</strong>, al ser la principal fuente de conversión.</li>
+      <li><strong>Filtro de procedencia de leads de bases</strong> (junto a Erika) para identificar fuentes más efectivas.</li>
+      <li><strong>Gestión según canal de preferencia</strong> del prospecto (llamada o WhatsApp).</li>
+      <li><strong>Fortalecimiento de la relación y comunicación</strong> dentro del equipo para mejorar el desempeño.</li>
+      <li><strong>Distribución estratégica de leads de CRM</strong> según desempeño individual de cada asesor.</li>
+    </ul>
+
+    <!-- ¿Cuál funcionó mejor? -->
+    <h3 class="sub-title">¿Cuál Funcionó Mejor?</h3>
+
+    <div class="insight-box gold-accent">
+      <h4><i class="fas fa-trophy"></i> Priorización y Filtrado de Fuentes</h4>
+      <p>La estrategia más efectiva fue la <strong>priorización y filtrado de fuentes</strong>, ya que permitió enfocar esfuerzos en los leads con mayor probabilidad de conversión. Adicionalmente, contar con un <strong>equipo alineado y en buena sintonía</strong> fue clave para lograr mejores resultados.</p>
+    </div>
+
+    <!-- ¿Cuál no funcionó? -->
+    <h3 class="sub-title">¿Cuál No Funcionó?</h3>
+
+    <div class="insight-box warning">
+      <h4><i class="fas fa-times-circle"></i> Visitas y Ferias</h4>
+      <p>Las visitas o ferias generaron <strong>pocos leads en comparación con el tiempo y recursos invertidos</strong>, los cuales pudieron haberse enfocado en la gestión de leads más calificados.</p>
+    </div>
+
+    <!-- ¿Cuál repetirían? -->
+    <h3 class="sub-title">Si Tuviéramos que Repetir Solo Una...</h3>
+
+    <div class="insight-box">
+      <h4><i class="fas fa-redo"></i> Distribución Estratégica de Leads de CRM</h4>
+      <p>Esta estrategia permite <strong>equilibrar resultados</strong>, apoyar al equipo y generar un sentido de <strong>acompañamiento entre todos</strong>. Es la que mayor impacto positivo genera tanto en resultados como en moral del equipo.</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       5. PROYECTÉMONOS
+       ════════════════════════════════════════ -->
+  <section class="section-card" id="proyecciones">
+    <div class="section-header">
+      <div class="section-icon"><i class="fas fa-rocket"></i></div>
+      <div>
+        <h2>5. Proyectémonos</h2>
+        <p class="section-subtitle">Qué queremos probar, qué necesitamos y qué apoyo pedimos</p>
+      </div>
+    </div>
+
+    <!-- ¿Qué quieren probar? -->
+    <h3 class="sub-title">¿Qué Queremos Probar el Próximo Semestre?</h3>
+
+    <div class="insight-box gold-accent">
+      <h4><i class="fas fa-lightbulb"></i> Estrategia de Acompañamiento</h4>
+      <p>Implementar una estrategia enfocada en el <strong>acompañamiento</strong>: identificar a los asesores con menor rendimiento y brindarles <strong>sesiones de apoyo (2 a 3 horas, de manera puntual)</strong> para optimizar su proceso y fortalecer su funnel de ventas.</p>
+    </div>
+
+    <!-- ¿Qué necesitan? -->
+    <h3 class="sub-title">¿Qué Necesitamos para Hacerlo Bien?</h3>
+
+    <ul class="content-list">
+      <li><strong>Aprobación y comprensión</strong> tanto del área ejecutiva como del equipo de asesores.</li>
+      <li><strong>Paciencia</strong> para permitir que la estrategia dé resultados progresivamente.</li>
+      <li><strong>Compromiso del equipo</strong> para participar activamente en las sesiones de acompañamiento.</li>
+    </ul>
+
+    <!-- ¿Qué apoyo necesitan? -->
+    <h3 class="sub-title">¿Qué Apoyo Real Necesitamos?</h3>
+
+    <div class="insight-box">
+      <h4><i class="fas fa-hands-helping"></i> Estabilización del Equipo</h4>
+      <p>Es importante <strong>estabilizar el equipo</strong>, ya que los cambios constantes de asesores afectan el enfoque y los resultados. Sería clave desarrollar una estrategia para <strong>reducir la rotación</strong>, ya sea mediante mejoras administrativas o beneficios que fomenten la permanencia.</p>
+    </div>
+
+    <div class="insight-box gold-accent">
+      <h4><i class="fas fa-user-cog"></i> Evaluación Individual y Metas Personalizadas</h4>
+      <p>También sería valioso <strong>evaluar individualmente a cada asesor</strong> para entender sus motivaciones y alinearlas con objetivos. Por ejemplo, establecer metas personalizadas como en el caso de Andrés, donde se le brindó la posibilidad de <strong>trabajar desde casa al cumplir ciertos resultados</strong>. Este tipo de iniciativas podría aumentar la motivación, el compromiso y la estabilidad del equipo.</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════ -->
+  <footer class="report-footer">
+    <div class="footer-line"></div>
+    <p><strong>Informe de Gestión Semestral</strong> — Documento confidencial</p>
+    <p style="margin-top: 4px;">Elaborado para revisión de dirección &bull; Semestre I — 2026</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
